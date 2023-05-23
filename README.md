@@ -16,7 +16,7 @@ For Academic Advisor :
 
 1. Review the transfer credit application
 2. Change the status of the application
-3. Generate Result Letter automatically 
+
 
 
 
