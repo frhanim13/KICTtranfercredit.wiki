@@ -3,12 +3,12 @@
 
 # Introduction
 
-#Objective
+# Objective
 
-#Features & Function 
+# Features & Function 
 
-#Sequence Diagram
+# Sequence Diagram
 
-#ERD
+# ERD
 
-#Mock-up 
+# Mock-up 
