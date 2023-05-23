@@ -1,5 +1,12 @@
 # Team Members
-
+| Names       | Matric          
+| ------------- |:-------------:
+| SITI NURFARAHANIM BINTI MOHD ISA     | 2119316
+| NOOR HAJAR ATIKAH BINTI MOHD YAMAN   | 2014788      
+| ARINA ABI | 2018924  
+| BIL O SOLYA     | 1913676
+| NUR 'AQILAH BINTI ZAINON   | 2110682      
+| NUR FARAH IWANI BINTI JAMSARI | 2118294
 
 # Introduction
 
