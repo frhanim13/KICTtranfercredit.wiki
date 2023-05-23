@@ -28,7 +28,8 @@ For Academic Advisor :
 
 
 # Sequence Diagram
-![sequence diagram drawio](https://github.com/frhanim13/KICTtranfercredit/assets/109907585/3b7a73f2-1637-4dc5-8d32-0bbc801de634)
+<img width="772" alt="Sequence diagram " src="https://github.com/frhanim13/KICTtranfercredit/assets/109907585/4b40f3b7-de57-460b-86b7-3c8c3bd32217">
+
 
 
 # ERD
