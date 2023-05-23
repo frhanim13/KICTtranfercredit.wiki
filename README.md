@@ -9,4 +9,4 @@
 | zebra stripes | are neat      
 
 
-# INTRODUCTION
+# Introduction
