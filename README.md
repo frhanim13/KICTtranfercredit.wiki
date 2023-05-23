@@ -15,7 +15,8 @@ For students:
 For Academic Advisor :
 
 1. Overview of transfer credit application
-2. 
+2. Change the status of the application
+3. Generate Result Letter automatically 
 
 
 
