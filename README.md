@@ -83,9 +83,26 @@ Completed details page
 Dashboard page for student
 ![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/bd4a4b84-59b0-4b61-8101-1dc67df4bba0)
 
+**Previous University Information page**
+![Previous University Details 1](https://github.com/frhanim13/KICTtranfercredit/assets/98082210/a41adb38-0a91-43ee-bb68-37c2dc4d5a5a)
+After the form is filled in, it will be recorded in the University History. It also has the 'edit' and 'delete' features.
+![Previous University Details 3](https://github.com/frhanim13/KICTtranfercredit/assets/98082210/60c067de-27b9-4f15-8490-a3030e45a137)
+When 'edit' button is clicked, it will redirect to the edit page and has the 'view current file' feature before editing.
+![Edit Prev Uni](https://github.com/frhanim13/KICTtranfercredit/assets/98082210/cb4869c8-b013-46cd-9bfb-47765bcc7433)
+Now it is edited.
+![Edited Prev Uni](https://github.com/frhanim13/KICTtranfercredit/assets/98082210/423e675a-e467-4ac7-ab55-fe62c30695c3)
 
+**New Application Form page**
+This form can be fill in if you have filled in your previous university details.
+![Application (can apply)](https://github.com/frhanim13/KICTtranfercredit/assets/98082210/1c3f9d24-3d0b-4c8e-bf63-ced51791714e)
+This form cannot be fill in if you have not fill in your previous university and it will give a warning to fill in the details first.
+Click the underlined sentences to be directed to the page.
+![Application (cannot apply)](https://github.com/frhanim13/KICTtranfercredit/assets/98082210/ae7e4f14-5d13-4e46-84d5-e28413d8277b)
+These are the courses that have already been registered to be review.
+![App (Applied)](https://github.com/frhanim13/KICTtranfercredit/assets/98082210/202e5676-31e8-43f4-9d33-df4290bc1b49)
 
-Edit/delete list in application; Don’t allow user to edit and delete course if status is  under review/approved/rejected.
+**Edit/delete list in application** 
+Don’t allow user to edit and delete course if status is  under review/approved/rejected.
 ![WhatsApp Image 2023-06-14 at 21 15 48](https://github.com/frhanim13/KICTtranfercredit/assets/103989074/58c97bd7-baa5-4c97-9d4f-668d1f6b2e92)
 ![WhatsApp Image 2023-06-14 at 21 16 43](https://github.com/frhanim13/KICTtranfercredit/assets/103989074/c0689c92-68fe-4927-be65-cbd83acbbbc6)
 ![WhatsApp Image 2023-06-14 at 21 17 15](https://github.com/frhanim13/KICTtranfercredit/assets/103989074/44955682-78a5-4f50-a03d-3270a981bed4)
@@ -94,7 +111,7 @@ Edit/delete list in application; Don’t allow user to edit and delete course if
 
 
 
-# Challange
+# Challenge
 1. Data Management: Managing and organizing the data related to dashboard can be complex. We need to design a database schema that effectively captures the relationships between different entities and implement data models that accurately represent the real-world entities and their attributes.
 2. Authentication and Authorization: Depending on the nature of the application, We need to implement user authentication and authorization mechanisms. This ensures that only authorized users can access and perform specific actions within the application. Designing a secure authentication system and managing user roles and permissions can be challenging.
 3. User Interface Design: Creating an intuitive and user-friendly interface for the dashboard and other pages is crucial for a good user experience. Designing an interface that presents complex information in a visually appealing and easily understandable way can be challenging. We need to consider data visualization techniques, responsive design for different screen sizes, and accessibility standards.
