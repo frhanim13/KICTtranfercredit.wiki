@@ -30,8 +30,7 @@ The objective of the transfer credit system is to simplify and streamline the pr
 For Students:
 1. Direct intake students can fill out the form online
 2. Upload their previous Course content in the application form
-3. Know the status of the application either "Submitted","Under Review" and "Result"
-4. Dashboard -> The application allows tracking and management of pending/completed/list of students/list of universities applications. It displays the total number of these applications in a specific section of the dashboard and provides a link to view more details about those applications. 
+3. Know the status of the application either "Submitted","Under Review" and "Result" 
  
 For Academic Advisor :
 
@@ -56,7 +55,9 @@ For Academic Advisor :
 # Admin
 
 Dashboard page for Admin
-![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/bbfee198-4fbb-43b8-aa11-08c833ca00f3)
+
+![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/d9a4c127-499c-4b31-a95e-8de2f9388631)
+
 Pending list page 
 ![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/8b4f2040-773f-4c8b-914d-96fad4a2c5a1)
 Pending details 
