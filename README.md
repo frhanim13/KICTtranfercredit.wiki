@@ -53,6 +53,8 @@ For Academic Advisor :
 # Captured Screen
 # Admin
 
+Dashboard page for Admin
+![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/bbfee198-4fbb-43b8-aa11-08c833ca00f3)
 
 
 
