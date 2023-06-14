@@ -52,8 +52,24 @@ For Academic Advisor :
 
 # Captured Screen
 Admin
+ - Arina -
+* Dashboard (total pending,total completed, etc. ) - click more info (redirect to page)
+<img width="1028" alt="Screenshot 2023-06-14 at 20 10 41" src="https://github.com/frhanim13/KICTtranfercredit/assets/103989074/c55a0bc6-9aa2-4748-9104-19431a885542">
+and here is its controller and and routes
+<img width="768" alt="Screenshot 2023-06-14 at 20 51 59" src="https://github.com/frhanim13/KICTtranfercredit/assets/103989074/6f627f09-98a6-460b-be93-abb9d1267e40">
+<img width="768" alt="Screenshot 2023-06-14 at 20 52 32" src="https://github.com/frhanim13/KICTtranfercredit/assets/103989074/faaae294-c864-4d87-9783-e44931d27218">
+
 
 Student
+- Arina -
+* edit/delete list in application.blade.php and edit-action.blade.php; Don’t allow user to edit and delete course if status is  under review/approved/rejected.
+<img width="1360" alt="Screenshot 2023-06-14 at 20 13 36" src="https://github.com/frhanim13/KICTtranfercredit/assets/103989074/a1c21acc-9cc2-4657-ac07-0e6c2d732618">
+<img width="1360" alt="Screenshot 2023-06-14 at 20 12 35" src="https://github.com/frhanim13/KICTtranfercredit/assets/103989074/8f3f87ba-1bb4-4f62-a743-39df213745f8">
+and here is its controller and and routes
+<img width="843" alt="Screenshot 2023-06-14 at 20 09 43" src="https://github.com/frhanim13/KICTtranfercredit/assets/103989074/28146d40-6200-4079-8b53-d781c909d0a0">
+<img width="768" alt="Screenshot 2023-06-14 at 20 49 24" src="https://github.com/frhanim13/KICTtranfercredit/assets/103989074/ac5e7818-45ca-4029-8153-69091346b420">
+
+
 
 # Challange
 
