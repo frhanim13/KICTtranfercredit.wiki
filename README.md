@@ -49,3 +49,13 @@ For Academic Advisor :
 <img width="1184" alt="Screenshot 2023-05-23 at 20 40 29" src="https://github.com/frhanim13/KICTtranfercredit/assets/103989074/3aec0bfa-a4f2-4b92-b148-746e89c8e614">
 
 # Mock-up 
+
+# Captured Screen
+Admin
+
+Student
+
+# Challange
+
+
+
