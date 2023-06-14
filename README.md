@@ -55,7 +55,14 @@ For Academic Advisor :
 
 
 
+
+
+
 # Student
+
+Dashboard page for student
+![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/bd4a4b84-59b0-4b61-8101-1dc67df4bba0)
+
 
 (Arina)
 * edit/delete list in application.blade.php and edit-action.blade.php; Don’t allow user to edit and delete course if status is  under review/approved/rejected.
