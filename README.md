@@ -56,7 +56,7 @@ Admin
 
 
 Student
--Arina-
+(Arina)
 * edit/delete list in application.blade.php and edit-action.blade.php; Don’t allow user to edit and delete course if status is  under review/approved/rejected.
 
 
