@@ -66,6 +66,10 @@ Dashboard page for student
 
 (Arina)
 * edit/delete list in application.blade.php and edit-action.blade.php; Don’t allow user to edit and delete course if status is  under review/approved/rejected.
+![WhatsApp Image 2023-06-14 at 21 15 48](https://github.com/frhanim13/KICTtranfercredit/assets/103989074/58c97bd7-baa5-4c97-9d4f-668d1f6b2e92)
+![WhatsApp Image 2023-06-14 at 21 16 43](https://github.com/frhanim13/KICTtranfercredit/assets/103989074/c0689c92-68fe-4927-be65-cbd83acbbbc6)
+![WhatsApp Image 2023-06-14 at 21 17 15](https://github.com/frhanim13/KICTtranfercredit/assets/103989074/44955682-78a5-4f50-a03d-3270a981bed4)
+
 
 
 
