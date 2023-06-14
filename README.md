@@ -72,9 +72,8 @@ Completed list page
 ![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/ad6465e0-ea30-4d3d-9c7c-da3bf681e10c)
 Completed details page
 ![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/8b17a6e1-e0fe-4a0c-98b7-a99aef6a2d30)
-
-
-
+List of University page
+<img width="1440" alt="List of University" src="https://github.com/frhanim13/KICTtranfercredit/assets/109907585/5bc94a49-570b-4879-b524-4384536f7c2c">
 
 
 
