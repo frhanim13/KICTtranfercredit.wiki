@@ -98,7 +98,7 @@ Edit/delete list in application; Don’t allow user to edit and delete course if
 1. Data Management: Managing and organizing the data related to dashboard can be complex. We need to design a database schema that effectively captures the relationships between different entities and implement data models that accurately represent the real-world entities and their attributes.
 2. Authentication and Authorization: Depending on the nature of the application, We need to implement user authentication and authorization mechanisms. This ensures that only authorized users can access and perform specific actions within the application. Designing a secure authentication system and managing user roles and permissions can be challenging.
 3. User Interface Design: Creating an intuitive and user-friendly interface for the dashboard and other pages is crucial for a good user experience. Designing an interface that presents complex information in a visually appealing and easily understandable way can be challenging. We need to consider data visualization techniques, responsive design for different screen sizes, and accessibility standards.
-4. Error Handling : Implementing adequate error management is the most difficult and time-consuming problem to solve. But ultimately, there will still be errors that lack the necessary expertise and experience to be corrected. 
+4. Error Handling : Implementing adequate error management is the most difficult and time-consuming problem to solve. But ultimately, there will still be errors that we are unable to fix because of our lack of expertise and experience 
 
 
 
