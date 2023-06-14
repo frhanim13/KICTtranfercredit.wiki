@@ -101,4 +101,8 @@ Edit/delete list in application; Don’t allow user to edit and delete course if
 4. Error Handling : Implementing adequate error management is the most difficult and time-consuming problem to solve. But ultimately, there will still be errors that we are unable to fix because of our lack of expertise and experience 
 
 
+There are several challenges and difficulties that we ecounter when we develop this system. First of all, fix the error. When developing this system there are a lot of error that we face, some of them can be solved but some of them not. We need to read and working the code carefully because sometimes it just a simple error. In addition, how to connect or link one page to another, sometimes just a simple mistake like put a false route or put a wrong controller. Other than that, implementing secure user authentication system with role-based access control. You need to handle user registration, login, password management and restrict access to certain functionalities based on user roles.
+
+
+
 
