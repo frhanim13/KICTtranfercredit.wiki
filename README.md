@@ -36,6 +36,7 @@ For Academic Advisor :
 
 1. Review the transfer credit application
 2. Change the status of the application
+3. Dashboard -> The application allows tracking and management of pending/completed/list of students/list of universities applications. It displays the total number of these applications in a specific section of the dashboard and provides a link to view more details about those applications.
 
 
 
