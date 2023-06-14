@@ -55,6 +55,20 @@ For Academic Advisor :
 
 Dashboard page for Admin
 ![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/bbfee198-4fbb-43b8-aa11-08c833ca00f3)
+Pending list page 
+![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/8b4f2040-773f-4c8b-914d-96fad4a2c5a1)
+Pending details 
+![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/cf51723f-ae36-4777-ad42-6d5a4c3017c7)
+
+Under Review list page 
+![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/71527eb8-b0b7-47a4-8bf1-4573bcd56c47)
+Under Review Details Page
+![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/736ec3bd-fac0-4e32-91a6-214b83f054db)
+Completed list page
+![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/ad6465e0-ea30-4d3d-9c7c-da3bf681e10c)
+Completed details page
+![image](https://github.com/frhanim13/KICTtranfercredit/assets/48370531/8b17a6e1-e0fe-4a0c-98b7-a99aef6a2d30)
+
 
 
 
