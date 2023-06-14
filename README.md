@@ -30,7 +30,8 @@ The objective of the transfer credit system is to simplify and streamline the pr
 For Students:
 1. Direct intake students can fill out the form online
 2. Upload their previous Course content in the application form
-3. Know the status of the application either "Submitted","Under Review" and "Result" 
+3. Know the status of the application either "Submitted","Under Review" and "Result"
+4. Dashboard -> The application allows tracking and management of pending/completed/list of students/list of universities applications. It displays the total number of these applications in a specific section of the dashboard and provides a link to view more details about those applications. 
  
 For Academic Advisor :
 
